@@ -8,7 +8,7 @@ i like people!
 
 [linkedin](https://www.linkedin.com/in/aruzhan-n) · [events](https://luma.com/arujam) · [hello@arujam.com](mailto:hello@arujam.com)
 
-**python · pytorch · lightgbm · sql · typescript · react · next.js · three.js**
+**i work across** ML (training, evals, post-training) · agents · web · mobile · hardware · data
 
 <br clear="right">
 
@@ -25,7 +25,7 @@ i like people!
 | event | what it was |
 |---|---|
 | [**pop the bubble**](https://www.popthebubblehack.co.uk/) | lead organiser. 36-hour hackathon, 80 builders, ~12% acceptance, £10K first prize · [site code](https://github.com/dotruru/popthebubble) |
-| [**the running hackathon**](https://www.runninghackathon.com/) | co-organiser. build only while running: 32 teams, 1,177 km run |
+| [**the running hackathon**](https://www.therunninghackathon.com/) | co-organiser. build only while running: 32 teams, 1,177 km run |
 | [**more on luma**](https://luma.com/arujam) | socials, founder meetups and hackathons in london |
 
 #### into right now
@@ -39,9 +39,13 @@ biosignals · what makes short videos hold attention · agents that do real work
 | project | what it is |
 |---|---|
 | [sliceandsort](https://github.com/dotruru/sliceandsort) | NIR spectrometer → fibre ID → where to cut a used garment to remake it |
-| [cursor-hack](https://github.com/dotruru/cursor-hack) | agent that reads PostHog funnels, rewrites an app's onboarding and ships it |
+| [cursor-hack](https://github.com/dotruru/cursor-hack) | agent that reads PostHog funnels, rewrites an app's onboarding and ships it ([nutribot](https://github.com/dotruru/nutribot) is the app) |
 | [echo](https://github.com/dotruru/echo) | tracks what executives promise on earnings calls against what happens |
-| [meta-mozart](https://github.com/davidscode404/meta-mozart) | interactive track analysis on top of stem separation *(team)* |
+| [fieldmind](https://github.com/dotruru/cactus-react-native/tree/main/FieldMind) | offline AI field assistant for construction sites, on-device models |
 | [watchtower](https://github.com/Alt5r/EncodeHack2026) | multi-agent wildfire command simulation *(team)* |
+| [meta-mozart](https://github.com/davidscode404/meta-mozart) | interactive track analysis on top of stem separation *(team)* |
+| [charter](https://github.com/snowcodeer/Charter) | AI travel agent: visas, flights, form filling *(team)* |
+| [emergent](https://github.com/Alt5r/emergentdeploy) | crisis data aggregator, UCL Agentverse 2025 *(team)* |
+| [mówka](https://github.com/snowcodeer/HackAvengers-Warsaw) | language-learning adventure game *(team)* |
 
 </details>
