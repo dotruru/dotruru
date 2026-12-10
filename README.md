@@ -40,8 +40,11 @@ biosignals · what makes short videos hold attention · agents that do real work
 |---|---|
 | judgment day | real-time generated video game: question AI characters, choose who to save. won wonder studios × machgen *(team, private)* |
 | [sliceandsort](https://github.com/dotruru/sliceandsort) | NIR spectrometer → fibre ID → where to cut a used garment to remake it |
-| [cursor-hack](https://github.com/dotruru/cursor-hack) | agent that reads PostHog funnels, rewrites an app's onboarding and ships it ([nutribot](https://github.com/dotruru/nutribot) is the app) |
+| [cursor-hack](https://github.com/dotruru/cursor-hack) | agent that reads PostHog funnels, rewrites an app's onboarding and ships it ([nutribot](https://github.com/snowcodeer/NutriBot) is the app) *(team)* |
+| [story chamber](https://github.com/snowcodeer/cursor-hack) | interactive story game: GPT-4 writes it, ElevenLabs voices it, Gemini draws it. cursor hack, nov 2025 *(team)* |
 | [echo](https://github.com/dotruru/echo) | tracks what executives promise on earnings calls against what happens |
+| [echo app](https://github.com/snowcodeer/Echo) | mobile social app with a built-in voice agent (Expo) *(team)* |
+| [operation iris](https://github.com/snowcodeer/operation-iris) | ESP32-S3 firmware driving a tiny OLED screen *(team, hardware)* |
 | [fieldmind](https://github.com/dotruru/cactus-react-native/tree/main/FieldMind) | offline AI field assistant for construction sites, on-device models |
 | [watchtower](https://github.com/Alt5r/EncodeHack2026) | multi-agent wildfire command simulation *(team)* |
 | [meta-mozart](https://github.com/davidscode404/meta-mozart) | interactive track analysis on top of stem separation *(team)* |
