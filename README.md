@@ -6,19 +6,11 @@ maths grad · palantir winter fellow · 2x exits · 9 hackathon wins · london
 
 i like people!
 
-[linkedin](https://www.linkedin.com/in/aruzhan-n) · [hello@arujam.com](mailto:hello@arujam.com)
+[linkedin](https://www.linkedin.com/in/aruzhan-n) · [events](https://luma.com/arujam) · [hello@arujam.com](mailto:hello@arujam.com)
+
+**python · pytorch · lightgbm · sql · typescript · react · next.js · three.js**
 
 <br clear="right">
-
-#### stack
-
-<img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,ts,react,nextjs,threejs,tailwind,nodejs,fastapi,gcp,vercel,git&perline=13" alt="Python, PyTorch, scikit-learn, TypeScript, React, Next.js, Three.js, Tailwind, Node.js, FastAPI, GCP, Vercel, Git">
-
-**ml** · PyTorch, LightGBM, scikit-learn, evals, post-training, biosignal processing (ECG, EEG, sleep)<br>
-**agents** · LLM pipelines, tool use, vision models, autonomous build-and-deploy loops<br>
-**web** · TypeScript, React, Next.js, Three.js, Tailwind, FastAPI<br>
-**data** · Python, SQL, time series, GCP<br>
-**languages** · English, Kazakh, Russian
 
 #### research
 
@@ -28,18 +20,28 @@ i like people!
 | [**sleep-staging**](https://github.com/dotruru/sleep-staging) | post-trained an open sleep stager on Sleep-EDF: 82.6% → 86.6% accuracy on unseen people |
 | [**creative-harness**](https://github.com/dotruru/creative-harness) | brief + audience → one piece + a scored decision trace. taste as familiarity and novelty *(in progress)* |
 
-#### hackathon builds
+#### events
 
-| project | what it is |
+| event | what it was |
 |---|---|
-| [**sliceandsort**](https://github.com/dotruru/sliceandsort) | NIR spectrometer → fibre ID → where to cut a used garment to remake it |
-| [**cursor-hack**](https://github.com/dotruru/cursor-hack) | agent that reads PostHog funnels, rewrites an app's onboarding and ships it |
-| [**echo**](https://github.com/dotruru/echo) | tracks what executives promise on earnings calls against what happens |
-| [**meta-mozart**](https://github.com/davidscode404/meta-mozart) | interactive track analysis on top of stem separation *(team)* |
-| [**watchtower**](https://github.com/Alt5r/EncodeHack2026) | multi-agent wildfire command simulation *(team)* |
-
-i also ran [pop the bubble](https://github.com/dotruru/popthebubble), a 36-hour, 80-builder hackathon in London.
+| [**pop the bubble**](https://www.popthebubblehack.co.uk/) | lead organiser. 36-hour hackathon, 80 builders, ~12% acceptance, £10K first prize · [site code](https://github.com/dotruru/popthebubble) |
+| [**the running hackathon**](https://www.runninghackathon.com/) | co-organiser. build only while running: 32 teams, 1,177 km run |
+| [**more on luma**](https://luma.com/arujam) | socials, founder meetups and hackathons in london |
 
 #### into right now
 
 biosignals · what makes short videos hold attention · agents that do real work · hand-drawn interactive web
+
+<details>
+<summary>hackathon archive</summary>
+<br>
+
+| project | what it is |
+|---|---|
+| [sliceandsort](https://github.com/dotruru/sliceandsort) | NIR spectrometer → fibre ID → where to cut a used garment to remake it |
+| [cursor-hack](https://github.com/dotruru/cursor-hack) | agent that reads PostHog funnels, rewrites an app's onboarding and ships it |
+| [echo](https://github.com/dotruru/echo) | tracks what executives promise on earnings calls against what happens |
+| [meta-mozart](https://github.com/davidscode404/meta-mozart) | interactive track analysis on top of stem separation *(team)* |
+| [watchtower](https://github.com/Alt5r/EncodeHack2026) | multi-agent wildfire command simulation *(team)* |
+
+</details>
