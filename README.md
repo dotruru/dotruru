@@ -2,9 +2,9 @@
 
 ### hi, i'm aru
 
-maths grad · palantir winter fellow · 3x founder, 1 exit · 9 hackathon wins · london
+maths grad · palantir winter fellow · 2x exits · 9 hackathon wins · london
 
-i build ML and agent systems, then sit with the people who use them until they actually work.
+i like people!
 
 [linkedin](https://www.linkedin.com/in/aruzhan-n) · [hello@arujam.com](mailto:hello@arujam.com)
 
