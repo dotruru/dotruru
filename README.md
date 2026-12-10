@@ -8,7 +8,7 @@ i like people!
 
 [linkedin](https://www.linkedin.com/in/aruzhan-n) · [events](https://luma.com/arujam) · [hello@arujam.com](mailto:hello@arujam.com)
 
-**i work across** ML (training, evals, post-training) · agents · web · mobile · hardware · data
+python · pytorch · lightgbm · sql · typescript · react · next.js · three.js · kotlin
 
 <br clear="right">
 
@@ -38,6 +38,7 @@ biosignals · what makes short videos hold attention · agents that do real work
 
 | project | what it is |
 |---|---|
+| judgment day | real-time generated video game: question AI characters, choose who to save. won wonder studios × machgen *(team, private)* |
 | [sliceandsort](https://github.com/dotruru/sliceandsort) | NIR spectrometer → fibre ID → where to cut a used garment to remake it |
 | [cursor-hack](https://github.com/dotruru/cursor-hack) | agent that reads PostHog funnels, rewrites an app's onboarding and ships it ([nutribot](https://github.com/dotruru/nutribot) is the app) |
 | [echo](https://github.com/dotruru/echo) | tracks what executives promise on earnings calls against what happens |
