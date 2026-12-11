@@ -24,7 +24,7 @@ python · pytorch · lightgbm · sql · typescript · react · next.js · three.
 
 | project | what it is |
 |---|---|
-| [**qoshqar**](https://github.com/dotruru/qoshqar) | grows kazakh ram's horns (қошқар мүйіз) out of one point in a photo until they take over the picture |
+| [**awesome kazakh design effects**](https://github.com/dotruru/awesome-kazakh-design-effects) | a growing collection of visual effects made from kazakh ornament, with code. first one: pick a dress, a horse or the sand in a photo and it turns into ram's horns (қошқар мүйіз) |
 | [**not awesome adhd**](https://dotruru.github.io/not-awesome-adhd/) | one-page guide to getting an ADHD diagnosis and meds in england, with a switch for what's different for women. every claim checked against its source · [repo](https://github.com/dotruru/not-awesome-adhd) |
 
 #### events
