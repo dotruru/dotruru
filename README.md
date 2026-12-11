@@ -20,6 +20,13 @@ python · pytorch · lightgbm · sql · typescript · react · next.js · three.
 | [**sleep-staging**](https://github.com/dotruru/sleep-staging) | post-trained an open sleep stager on Sleep-EDF: 82.6% → 86.6% accuracy on unseen people |
 | [**creative-harness**](https://github.com/dotruru/creative-harness) | brief + audience → one piece + a scored decision trace. taste as familiarity and novelty *(in progress)* |
 
+#### things i made
+
+| project | what it is |
+|---|---|
+| [**qoshqar**](https://github.com/dotruru/qoshqar) | grows kazakh ram's horns (қошқар мүйіз) out of one point in a photo until they take over the picture |
+| [**not awesome adhd**](https://dotruru.github.io/not-awesome-adhd/) | one-page guide to getting an ADHD diagnosis and meds in england, with a switch for what's different for women. every claim checked against its source · [repo](https://github.com/dotruru/not-awesome-adhd) |
+
 #### events
 
 | event | what it was |
