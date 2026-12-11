@@ -6,7 +6,7 @@ maths grad · palantir winter fellow · 2x exits · 9 hackathon wins · london
 
 i like people!
 
-[linkedin](https://www.linkedin.com/in/aruzhan-n) · [events](https://luma.com/arujam) · [hello@arujam.com](mailto:hello@arujam.com)
+[linkedin](https://www.linkedin.com/in/aruzhan-n)
 
 python · pytorch · lightgbm · sql · typescript · react · next.js · three.js · kotlin
 
@@ -33,7 +33,7 @@ python · pytorch · lightgbm · sql · typescript · react · next.js · three.
 |---|---|
 | [**pop the bubble**](https://www.popthebubblehack.co.uk/) | lead organiser. 36-hour hackathon, 80 builders, ~12% acceptance, £10K first prize · [site code](https://github.com/dotruru/popthebubble) |
 | [**the running hackathon**](https://www.therunninghackathon.com/) | co-organiser. build only while running: 32 teams, 1,177 km run |
-| [**more on luma**](https://luma.com/arujam) | socials, founder meetups and hackathons in london |
+| **more** | socials, founder meetups and hackathons in london |
 
 #### into right now
 
